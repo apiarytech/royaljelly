@@ -260,9 +260,10 @@ func NEXTAFTER32(x, y iec.REAL) iec.REAL {
 	return iec.REAL(math.Nextafter32(float32(x), float32(y)))
 }
 
-// POW returns in1**in2, the base-in1 exponential of in2.
+// POW returns in1**in2, the base-in1 exponential of in2, the same bits on
+// every processor (Pow).
 func POW(in1 iec.LREAL, in2 iec.LREAL) iec.LREAL {
-	return iec.LREAL(math.Pow(float64(in1), float64(in2)))
+	return iec.LREAL(Pow(float64(in1), float64(in2)))
 }
 
 // POW10 returns in1**in2, the base-in1 exponential of in2.

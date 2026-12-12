@@ -15,6 +15,7 @@ import (
 	"math"
 
 	"github.com/apiarytech/royaljelly/iec"
+	rjmath "github.com/apiarytech/royaljelly/std/math"
 )
 
 /*********************************/
@@ -82,7 +83,7 @@ func ATAN[T iec.ANY_REAL](in T) T {
 // EXPT performs exponentiation (IN1**IN2). Overloaded for ANY_REAL(IN1) and ANY_NUM(IN2).
 func EXPT[T1, T2 iec.ANY_REAL](base T1, exponent T2) T1 {
 	// The result type is the same as the base type (ANY_REAL).
-	return T1(math.Pow(float64(base), float64(exponent)))
+	return T1(rjmath.Pow(float64(base), float64(exponent)))
 }
 
 // TRUNC truncates a real number to an integer. Overloaded for ANY_REAL to ANY_INT.
